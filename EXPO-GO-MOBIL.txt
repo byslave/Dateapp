@@ -1,0 +1,44 @@
+Date? — Expo Go ile Mobilde Açma
+==================================
+
+2 yontem var:
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+YONTEM 1 — TUNNEL (hemen, kolay)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+PC acikken her yerden Expo Go ile ac.
+
+1) baslat-expo-tunnel.bat cift tikla
+2) Ilk seferde ucretsiz Expo hesabi ac: https://expo.dev/signup
+   Terminalde: npx expo login
+3) QR kod cikar → Expo Go ile tara
+4) Mobil veri / farkli Wi-Fi de calisir
+
+NOT: PC kapaninca app kapanir.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+YONTEM 2 — EAS (PC kapaliyken de acilir)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Expo sunucularina yukle — link paylasilir.
+
+1) npm install -g eas-cli
+2) npx expo login
+3) eas init          (proje olusturur)
+4) eas update:configure
+5) eas update --branch preview --message "Date? mobil"
+
+Sonra expo.dev hesabinda projenin linkini al.
+Expo Go → "Enter URL" veya expo.dev'den ac.
+
+Detay: https://docs.expo.dev/eas-update/getting-started/
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+OZET
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Simdi test     → baslat-expo-tunnel.bat
+Surekli acik   → EAS Update (Yontem 2)
+Tarayici web   → Vercel (GITHUB-YUKLEME.txt)
+
+Expo Go indir:
+  Android: Play Store "Expo Go"
+  iPhone: App Store "Expo Go"

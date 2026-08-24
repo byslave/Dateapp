@@ -1,0 +1,32 @@
+Date? — Nasıl Çalıştırılır (Güncel)
+====================================
+
+Proje klasörleri (ikisi de güncel):
+  C:\Users\pc\Projects\date-app
+  C:\Users\pc\Desktop\date-app
+
+İLK KURULUM (sadece bir kez)
+----------------------------
+1) Node.js LTS kur: https://nodejs.org
+2) Proje klasörüne gir (Desktop veya Projects)
+3) Terminal / CMD:
+   npm install
+
+PC'DE AÇMAK (localhost)
+-----------------------
+Çift tık: baslat-web.bat
+  → http://localhost:8081
+
+Telefonda (Expo Go SDK 54):
+  baslat-mobil.bat çift tık → QR kod tara
+  veya: exp://192.168.1.6:8081 (aynı Wi-Fi)
+
+ONLINE AÇMAK (localhost değil — internetten)
+--------------------------------------------
+GitHub'a yükle → Vercel'e bağla (ücretsiz).
+Adım adım: GITHUB-YUKLEME.txt dosyasına bak.
+
+Demo mod: lib/mockData.ts → DEMO_MODE = true (varsayılan)
+Supabase: SUPABASE-KURULUM.txt
+
+Sorun: beyaz ekran → Ctrl+Shift+R, terminalde hata var mı bak.

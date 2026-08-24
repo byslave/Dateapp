@@ -1,0 +1,69 @@
+{
+  "expo": {
+    "name": "Date?",
+    "slug": "date-app",
+    "version": "1.0.0",
+    "runtimeVersion": {
+      "policy": "appVersion"
+    },
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "scheme": "dateapp",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#FFF9F9"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.dateapp.mobile",
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "Yakındaki kişileri göstermek ve buluşmayı doğrulamak için konumuna ihtiyacımız var.",
+        "NSLocationAlwaysAndWhenInUseUsageDescription": "50m yakınlık doğrulaması için arka planda konum kullanılır."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#FFF9F9"
+      },
+      "package": "com.dateapp.mobile",
+      "permissions": [
+        "ACCESS_COARSE_LOCATION",
+        "ACCESS_FINE_LOCATION",
+        "RECEIVE_BOOT_COMPLETED",
+        "VIBRATE"
+      ]
+    },
+    "plugins": [
+      "expo-router",
+      "expo-secure-store",
+      [
+        "expo-location",
+        {
+          "locationAlwaysAndWhenInUsePermission": "Buluşma doğrulaması için konumuna erişmemiz gerekiyor."
+        }
+      ],
+      [
+        "expo-notifications",
+        {
+          "icon": "./assets/icon.png",
+          "color": "#FFB5BA"
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Profil fotoğrafları yüklemek için galerine erişmemiz gerekiyor."
+        }
+      ],
+      "expo-asset",
+      "expo-font"
+    ],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}

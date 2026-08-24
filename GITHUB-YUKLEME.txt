@@ -1,0 +1,58 @@
+Date? — GitHub + Online Yayın (Vercel)
+=========================================
+
+Bu rehberle projeyi GitHub'a yükleyip internetten açabilirsin
+(localhost olmadan, link paylaşılabilir).
+
+ADIM 1 — Git kur (bir kez)
+--------------------------
+https://git-scm.com/download/win
+Kurulumda varsayılanları kabul et. Cursor'u yeniden başlat.
+
+ADIM 2 — GitHub'da boş repo oluştur
+-----------------------------------
+1) https://github.com/new
+2) Repo adı: date-app (veya date-question)
+3) Public seç (herkes görsün istiyorsan)
+4) README / .gitignore EKLEME (boş repo)
+5) Create repository
+
+ADIM 3 — Projeyi GitHub'a yükle
+-------------------------------
+Proje klasöründe CMD aç (Desktop\date-app veya Projects\date-app):
+
+  github-push.bat
+
+İlk seferde GitHub kullanıcı adı + şifre/token sorar.
+Şifre yerine Personal Access Token kullan:
+  GitHub → Settings → Developer settings → Personal access tokens
+
+Veya manuel:
+  git init -b main
+  git add -A
+  git commit -m "Date? app - initial"
+  git remote add origin https://github.com/KULLANICI/date-app.git
+  git push -u origin main
+
+ADIM 4 — İnternetten canlı aç (Vercel — ücretsiz)
+-------------------------------------------------
+1) https://vercel.com → GitHub ile giriş
+2) Add New Project → date-app reposunu seç
+3) Framework: Other
+4) Build Command:
+     npm install && npx expo export --platform web
+5) Output Directory: dist
+6) Deploy
+
+Bitince sana bir link verir:
+  https://date-app-xxxxx.vercel.app
+Bu linki telefondan da açabilirsin.
+
+NOTLAR
+------
+- .env dosyası GitHub'a GİTMEZ (.gitignore'da)
+- Demo modda Supabase olmadan çalışır
+- GitHub linki = kod; Vercel linki = çalışan site
+
+Berat bana GitHub kullanıcı adını ve repo adını verirsen
+Cursor'dan push adımlarında yardımcı olurum.
